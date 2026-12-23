@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cappiani music case</title>
+<meta name="claude:search" content="A working 3D model of US Patent 346,530, Luisa Cappiani's sheet-music case of 1886. Open the cover and lid, draw the ribbon, take out any of 73 numbered pieces, cut the case in half, or lay the patent's own figures over the model. It can be shown as made, in alligator-skin or plush, or as drawn, in the style of a patent engraving. Also known as an interactive patent drawing or 3D product viewer, with the full patent text.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@400..900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&family=Vast+Shadow&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-look="drawn">
+
+<header>
+  <h1>Cappiani’s <span>sheet-music case</span></h1>
+  <p>Luisa Cappiani, an opera singer turned voice teacher in New York, patented this in 1886 to find one song in a pile of 73. Pull the ribbon and the pile slides out in steps, so that every number shows.</p>
+  <p class="meta">US Patent 346,530, August 3, 1886</p>
+</header>
+
+<div id="stage" data-look="drawn">
+  <canvas id="c" tabindex="0" role="application" aria-label="3D model of the case. Drag or use the arrow keys to turn it, plus and minus to zoom."></canvas>
+  <div id="fig"><img id="scan" class="black" src="img/fig1.webp" width="1420" height="960" alt="Figure 1 of the patent: the case standing open, with the ribbon drawn and sheet 25 half out of the pile."></div>
+  <svg id="lines" aria-hidden="true"></svg>
+  <div id="letters" hidden></div>
+  <p id="tip" hidden></p>
+  <div id="hand">
+    <button type="button" id="nearer" aria-label="Zoom in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button>
+    <button type="button" id="farther" aria-label="Zoom out"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button>
+    <button type="button" id="again" aria-label="Back to the first view"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 7.2A6.6 6.6 0 1 1 3.4 11M4 3v4.4h4.4"/></svg></button>
+  </div>
+  <div id="dock">
+    <p id="say" role="status">Loading the model…</p>
+    <input type="range" id="t" min="0" max="4" step="0.005" value="3.1" aria-label="Work the case, from shut to a sheet in hand">
+    <div id="stops">
+      <button type="button" data-t="0">Shut</button><button type="button" data-t="1">Cover<span> back</span></button><button type="button" data-t="2">Lid<span> down</span></button><button type="button" data-t="3">Ribbon<span> drawn</span></button><button type="button" data-t="4">Sheet<span> out</span></button>
+    </div>
+    <div id="tools">
+      <div class="set" role="group" aria-label="Look"><button type="button" data-look-to="made" aria-pressed="false">As made</button><button type="button" data-look-to="drawn" aria-pressed="true">As drawn</button></div>
+      <button type="button" id="cut" aria-pressed="false">Cut open</button>
+      <button type="button" id="abc" aria-pressed="false">Letters</button>
+      <div class="set" role="group" aria-label="The patent's figures"><button type="button" data-fig="1" aria-pressed="true">Fig. 1</button><button type="button" data-fig="2" aria-pressed="false">Fig. 2</button><button type="button" data-fig="3" aria-pressed="false">Fig. 3</button></div>
+      <div class="set" id="skins" role="group" aria-label="Covering"><button type="button" data-skin="0" aria-pressed="true">Alligator</button><button type="button" data-skin="1" aria-pressed="false">Plush</button></div>
+      <label id="inkBox" hidden><span class="long">Patent’s ink</span><span class="short">Ink</span><input type="range" id="ink" min="0" max="100" value="100" aria-label="Patent’s ink"></label>
+    </div>
+  </div>
+</div>
+
+<main>
+  <nav id="index" aria-label="Sections"><a href="#works">How it works</a><a href="#parts">Parts</a><a href="#open">Guesses</a><a href="#clash">Conflicts</a><a href="#close">Accuracy</a><a href="#patent">Full text</a></nav>
+
+  <section id="works">
+    <h2>How it works</h2>
+    <div class="step" data-scene="shut">
+      <h3>Shut, it carries like a small case</h3>
+      <p>The outer cover H folds down over the front, with a handle M to lift it by and metal plates N on its corners. Behind it stands the inner lid F, so the music is closed in twice.</p>
+    </div>
+    <div class="step" data-scene="back">
+      <h3>Throw back the cover</h3>
+      <p>The cover turns right over and stands upright on the top. Its inner face is an index, ruled into numbered lines for the titles. In the patent’s drawing these are 32 to 73.</p>
+    </div>
+    <div class="step" data-scene="down">
+      <h3>Let down the lid</h3>
+      <p>The lid drops until the tape G stops it level. Now it is a shelf for the music to slide on to, and its inner face holds the first 31 titles.</p>
+    </div>
+    <div class="step" data-scene="pull">
+      <h3>Draw the ribbon</h3>
+      <p>This is the invention. The ribbon L is fixed under the top. It hangs down behind the pile, passes under it and comes out over the lid. Pulled, it pushes the pile from behind, lowest sheets first, and leaves the front as a slope of steps. Each piece has its number written in a bottom corner, and now every one of them shows.</p>
+      <p><button type="button" class="go" id="numbers">Look at the numbers</button></p>
+    </div>
+    <div class="step" data-scene="take">
+      <h3>Take out the piece</h3>
+      <p>Find the title in the index, then its number in the pile. No. 25 is the sheet the patent shows half drawn out. Press any line of the index, or the edge of any piece in the pile, to take another.</p>
+      <label class="pick">Or choose it here<select id="piece" autocomplete="off"></select></label>
+    </div>
+  </section>
+
+  <section id="parts" data-scene="parts">
+    <h2>The fourteen lettered parts</h2>
+    <p>Press one to single it out. The letters run from A to O and skip J.</p>
+    <ul>
+      <li><button type="button" data-p="A"><i>A</i><b>The case</b><q>made of pasteboard or any other preferred material, and is covered with alligator-skin, plush, or any other preferred material</q></button></li>
+      <li><button type="button" data-p="B"><i>B</i><b>The bottom</b><q>extends for a suitable distance beyond the open end thereof</q></button></li>
+      <li><button type="button" data-p="C"><i>C</i><b>The sides</b><q>have projecting flanges D</q></button></li>
+      <li><button type="button" data-p="D"><i>D</i><b>The flanges</b><q>extend beyond the open end of the case to the outer edge of the projecting portion of the bottom B</q></button></li>
+      <li><button type="button" data-p="E"><i>E</i><b>The cut corners</b><q>beveled or inclined, as at E</q></button></li>
+      <li><button type="button" data-p="F"><i>F</i><b>The lid</b><q>has one edge hinged to the projecting outer edge of the bottom B of the case</q></button></li>
+      <li><button type="button" data-p="G"><i>G</i><b>The tape</b><q>supports the said lid in a horizontal position when the same is opened</q></button></li>
+      <li><button type="button" data-p="H"><i>H</i><b>The cover</b><q>arranged to be thrown back and supported in a vertical position upon the top of the case</q></button></li>
+      <li><button type="button" data-p="I"><i>I</i><b>The top</b><q>an outer cover, which is hinged to the top I of the case</q></button></li>
+      <li><button type="button" data-p="K"><i>K</i><b>The cover’s flanges</b><q>fit over the projecting side flanges, D, of the case when the cover is closed</q></button></li>
+      <li><button type="button" data-p="L"><i>L</i><b>The ribbon</b><q>of a suitable length to bear against the upper side of the case, the rear end thereof and the bottom, and extend outwardly</q></button></li>
+      <li><button type="button" data-p="M"><i>M</i><b>The handle</b><q>may be of any preferred ornamental construction</q></button></li>
+      <li><button type="button" data-p="N"><i>N</i><b>The wear-plates</b><q>to prevent injury to the corners of the covers H by abrasion</q></button></li>
+      <li><button type="button" data-p="O"><i>O</i><b>The cushions</b><q>to prevent the case from wearing or scratching the upper side of the music-stand</q></button></li>
+    </ul>
+  </section>
+
+  <section id="open" data-scene="rest">
+    <h2>What the patent leaves open</h2>
+    <dl>
+      <dt>Size</dt><dd>The patent gives no measurements. American sheet music before the First World War was about 11 by 14 inches. If the pile in the sections is 14 inches long, the case is 42 cm long and 18 cm high.</dd>
+      <dt>Width</dt><dd>No figure shows it square on, and Fig. 1 fits any width from 29 to 41 cm about equally well. This one is 33 cm, enough for sheets 11 inches wide.</dd>
+      <dt>The front of the handle</dt><dd>Both sections show the handle edge-on, and Fig. 1 hides it. A brass drop handle on two rosettes matches the edge view.</dd>
+      <dt>Materials</dt><dd>The patent offers alligator-skin or plush. The colours, the paper lining, the brass and the scarlet of the ribbon are guesses.</dd>
+      <dt>The other seventy titles</dt><dd>The patent names pieces 1 to 3. Nos. 4 to 73 are not from the patent: they are arias a singer could have owned by 1886, picked to fill the index. No. 25 is Sélika’s from <i>L’Africaine</i>, a part Cappiani sang.</dd>
+    </dl>
+  </section>
+
+  <section id="clash" data-scene="rest">
+    <h2>Where the patent disagrees with itself</h2>
+    <ol class="odd">
+      <li>The lid is said to fold up <q>between the outer edges of the projecting flanges E.</q> E is only the cut corner. The flanges are D.</li>
+      <li>The index runs to 73 and so do the numbers in the pile, but <button type="button" class="see" data-fig="2">Fig. 2</button> draws 48 sheets and <button type="button" class="see" data-fig="3">Fig. 3</button> draws 43.</li>
+      <li>The same pile is 5% longer in Fig. 2 than in Fig. 3. The model takes the average.</li>
+      <li>The ribbon is said to come out <q>between the inner and outer lids.</q> Fig. 2 tucks it behind the inner lid, with no weight on its end and too little of it to reach as far as it does in Fig. 3.</li>
+      <li>The sections rule the table level with the underside of the case, so the cushions O would have to sink into it.</li>
+      <li>The cover’s hinge is a strip on the outside of the joint in Fig. 2 and on the inside in Fig. 3. The model follows Fig. 2.</li>
+      <li>The lid F is about a quarter longer in <button type="button" class="see" data-fig="1">Fig. 1</button> than in the sections, and the ribbon comes out some 10 cm further. The model follows the sections, which is why both stop short of the patent’s ink.</li>
+      <li>The printer could not read the Italian. <q>Clafero Orpheo</q> must be “Che farò”, from <i>Orfeo ed Euridice</i>, and <q>D’Amor Sul’ah</q> is “D’amor sull’ali rosee”.</li>
+      <li>The lid’s index is there to be read while choosing, but the pile drawn forward covers about half of it.</li>
+    </ol>
+  </section>
+
+  <section id="close" data-scene="close">
+    <h2>How close the model is</h2>
+    <p>Each of the patent’s figures can be laid over the model, seen from the same place. The model is in black and the patent in red.</p>
+    <ul class="big"><li><b>4 mm</b>Fig. 1, 18 corners of the case and cover</li><li><b>1 mm</b>Fig. 2, 11 corners of the boards</li><li><b>1 mm</b>Fig. 3, 11 corners of the boards</li></ul>
+    <p>These are the typical gaps between a corner in the model and the same corner in the patent, at the size of the real case. No one viewpoint fits all of Fig. 1, and four of its corners are 12 to 14 mm off. In Figs. 2 and 3 the paper and the ribbon are up to 13 mm off, because the two figures disagree about them and the model sits between.</p>
+    <p><button type="button" class="go" data-fig="1">Fig. 1</button><button type="button" class="go" data-fig="2">Fig. 2</button><button type="button" class="go" data-fig="3">Fig. 3</button></p>
+  </section>
+
+  <section id="patent" data-scene="rest">
+    <h2>The patent, word for word</h2>
+    <p>Read from the scan, with the printing kept as it was. Press a letter to see the part.</p>
+    <div class="sheet">
+      <header><strong>United States Patent Office.</strong>Luisa Cappiani, of New York, N. Y.<br>Sheet-Music Case.<br><small>Specification forming part of Letters Patent No. 346,530, dated August 3, 1886.<br>Application filed April 5, 1886. Serial No. 197,914. (No model.)</small></header>
+<p class=flush><i>To all whom it may concern:</i></p>
+<p>Be it known that I, Luisa Cappiani, a citizen of the United States, residing at New York, in the county of New York and State of New York, have invented a new and useful Improvement in Sheet-Music Cases, of which the following is a specification.</p>
+<p>My invention relates to an improvement in sheet-music cases; and it consists in the peculiar construction and arrangement of devices, that will be more fully set forth hereinafter, and particularly pointed out in the claims.</p>
+<p>In the drawings, <button type="button" class="r" data-fig="1">Figure 1</button> is a perspective view of a sheet-music case embodying my improvements, with the lids open to disclose the sheet-music. <button type="button" class="r" data-fig="2">Fig. 2</button> is a vertical longitudinal sectional view of the same, showing the lids closed. <button type="button" class="r" data-fig="3">Fig. 3</button> is a similar view with the lids open.</p>
+<p><button type="button" class="r" data-p="A">A</button> represents a rectangular case, which is made of pasteboard or any other preferred material, and is covered with alligator-skin, plush, or any other preferred material, and ornamented in any desired style, so as to make the case beautiful and attractive. One end of the case is open, and the bottom <button type="button" class="r" data-p="B">B</button> of the case extends for a suitable distance beyond the open end thereof. The sides <button type="button" class="r" data-p="C">C</button> of the case have projecting flanges <button type="button" class="r" data-p="D">D</button>, which extend beyond the open end of the case to the outer edge of the projecting portion of the bottom <button type="button" class="r" data-p="B">B</button>. The upper corners of the flanges <button type="button" class="r" data-p="D">D</button> are beveled or inclined, as at <button type="button" class="r" data-p="E">E</button>.</p>
+<p><button type="button" class="r" data-p="F">F</button> represents the inner lid, which has one edge hinged to the projecting outer edge of the bottom <button type="button" class="r" data-p="B">B</button> of the case, whereby the said lid may be folded upwardly between the outer edges of the projecting flanges <button type="button" class="r" data-p="E">E</button>. This lid is connected to one of the flanges <button type="button" class="r" data-p="D">D</button> by means of a ribbon or tape, <button type="button" class="r" data-p="G">G</button>, which supports the said lid in a horizontal position when the same is opened.</p>
+<p><button type="button" class="r" data-p="H">H</button> represents an outer cover, which is hinged to the top <button type="button" class="r" data-p="I">I</button> of the case. This cover is provided with side flanges, <button type="button" class="r" data-p="K">K</button>, which fit over the projecting side flanges, <button type="button" class="r" data-p="D">D</button>, of the case when the cover is closed, the said outer cover being adapted to fold over the inner lid, <button type="button" class="r" data-p="F">F</button>. The inner side of the said inner lid forms a tablet, (index,) which is suitably ruled and divided into any desired number of vertical columns, and to the left of each line of each column of the tablet is inscribed a figure or number, which figures run successively from 1 up to any desired number, according to the capacity of the case. The inner side of the outer lid or cover, <button type="button" class="r" data-p="H">H</button>, also forms a tablet, and is likewise ruled and divided into vertically-numbered columns.</p>
+<p>To the top of the case, on the inner side thereof, at a suitable distance from the rear end of the case, is attached one end of a draw ribbon or tape, <button type="button" class="r" data-p="L">L</button>. This ribbon is of a suitable length to bear against the upper side of the case, the rear end thereof and the bottom, and extend outwardly from the case between the inner and outer lids. The outer end of the said ribbon or tape is provided with a suitable weight, pendant, or tassel, or other preferred device, to prevent the ribbon from slipping through the fingers.</p>
+<p>The outer cover or lid, <button type="button" class="r" data-p="H">H</button>, of the case is provided on its outer side with a suitable handle, <button type="button" class="r" data-p="M">M</button>, which may be of any preferred ornamental construction, and the corners of the said cover are provided with wear-plates or corner-bindings <button type="button" class="r" data-p="N">N</button>, which may be of any suitable preferred ornamental form, and the function of which is to prevent injury to the corners of the covers <button type="button" class="r" data-p="H">H</button> by abrasion.</p>
+<p>The bottom of the case is provided at its corners with cushions <button type="button" class="r" data-p="O">O</button>, made of any suitable elastic material, to prevent the case from wearing or scratching the upper side of the music-stand, upon which the case is placed.</p>
+<p>The sheets of music are divided into separate classes or varieties—such as operatic arias, church music, &amp;c.—and sheets belonging to each separate class are placed in separate cases. Each piece of music is numbered at the bottom of the sheet, at either the right or left hand corner, and the said sheets are placed in the case one above the other, the pile lying upon the tape or ribbon <button type="button" class="r" data-p="L">L</button>. The name of each numbered sheet is inscribed in its appropriate place opposite the corresponding number on the tablets <button type="button" class="r" data-p="F">F</button> and <button type="button" class="r" data-p="H">H</button>. For instance, the title of sheet No. 1—“Clafero Orpheo,” par Gluck—is inscribed on line No. 1 of the tablet <button type="button" class="r" data-p="F">F</button>, the title of sheet No. 2—“D’Amor Sul’ah, Trovatore,” Verdi—being inscribed on the second line of the said tablet, and the title of the third sheet—“Casta Diva,” Norma, Bellini—being inscribed on the third line of the said tablet, and so on for each succeeding sheet of music.</p>
+<p>If the capacity of the case is such that there is not room upon the tablet <button type="button" class="r" data-p="F">F</button> for the names of all the pieces of music, the index may be continued from the tablet <button type="button" class="r" data-p="F">F</button> to the tablet <button type="button" class="r" data-p="H">H</button>, as will be readily understood.</p>
+<p>When it is desired to abstract a certain sheet of music from the case, the covers <button type="button" class="r" data-p="F">F</button> and <button type="button" class="r" data-p="H">H</button> are first opened, and the musician draws upon the tape or ribbon <button type="button" class="r" data-p="L">L</button>, thereby sliding the pile of music forwardly from the case onto the lid or cover <button type="button" class="r" data-p="F">F</button>. The sheets at the bottom of the pile are moved first, and the superincumbent sheets are moved successively by the action of the ribbon or tape, which arranges the bottom edges of the sheets upon an incline on the lid or cover <button type="button" class="r" data-p="F">F</button>, thereby enabling the desired sheet to be readily selected from the pile and withdrawn. When the piece has been sung or played, the musician returns it to its proper place in the pile of its number.</p>
+<p>A music-case thus constructed will be found of great utility and convenience, as it provides a means for keeping the music in regular order, and renders each sheet accessible at any moment, thus saving the time usually lost in searching for a particular sheet in a large pile. This music-case also forms an attractive ornament for the music-stand in the parlor, and is economical inasmuch as it preserves the paper, preventing it from getting torn or soiled.</p>
+<p>Having thus described my invention, I claim—</p>
+<p>1. The sheet-music case comprising a rectangular box or case, <button type="button" class="r" data-p="A">A</button>, having one lid, <button type="button" class="r" data-p="F">F</button>, hinged to its open end, the tape or strap <button type="button" class="r" data-p="G">G</button>, to support and hold the lid in a horizontal position when it is thrown down for use, the upper or outer cover, <button type="button" class="r" data-p="H">H</button>, hinged to the case and arranged to be thrown back and supported in a vertical position upon the top of the case, so as to expose the index on the inner face of the outer cover, the inner cover or lid, <button type="button" class="r" data-p="F">F</button>, fitting between the inner sides of the case, and the outer covering, <button type="button" class="r" data-p="H">H</button>, inclosing the inner cover and the front end of the case when the case is closed, and the ribbon or tape <button type="button" class="r" data-p="L">L</button>, secured to the top of the case forward of the rear end, passed behind and under the pile of music in the case, and extending out over and resting upon the inner cover or lid, <button type="button" class="r" data-p="F">F</button>, whereby when the ribbon or tape is pulled upon the sheets of music will be moved forwardly from the case and be supported by the lid <button type="button" class="r" data-p="F">F</button>, substantially as described.</p>
+<p>2. The sheet-music case comprising a rectangular box or case, <button type="button" class="r" data-p="A">A</button>, having the inner lid, <button type="button" class="r" data-p="F">F</button>, hinged to the open end thereof, the tape or strap <button type="button" class="r" data-p="G">G</button>, to support or hold said lid in a horizontal position when it is thrown down for use, the upper or outer cover or lid, <button type="button" class="r" data-p="H">H</button>, hinged to the case and arranged to be thrown back and supported in a vertical position upon the top of the case, so as to expose the index on the inner face of the outer cover, the inner cover or lid, <button type="button" class="r" data-p="F">F</button>, fitting between the inner sides of the case, and the outer cover, <button type="button" class="r" data-p="H">H</button>, inclosing the inner cover and the front end of the case when the case is closed, as set forth.</p>
+<p>In testimony that I claim the foregoing as my own I have hereto affixed my signature in presence of two witnesses.</p>
+
+      <p class="end">LUISA CAPPIANI.</p>
+      <p class="flush">Witnesses:<br>E. G. Siggert,<br>Wm. N. Moore.</p>
+    </div>
+  </section>
+
+  <section id="cappiani">
+    <h2>Luisa Cappiani</h2>
+    <p>She was born Luisa Young and sang as Luisa Kapp-Young, first in <i>La Juive</i> in 1860. Among her parts were Elisabeth, Ortrud, Fidès, Leonore and Sélika, which she sang 32 times in one carnival season at Parma. Later she taught singing in New York. She died in Zürich in 1919.</p>
+    <p>One biography has her move to New York in 1881 and another in 1894. The patent has her living there in April 1886. Neither mentions the patent.</p>
+  </section>
+
+  <section id="sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>The patent: <a href="https://patents.google.com/patent/US346530A/en">US 346,530 at Google Patents</a></li>
+      <li>Her life: <a href="https://en.wikisource.org/wiki/Woman_of_the_Century/Luisa_Cappiani">A Woman of the Century, 1893</a>, and <a href="https://en.wikipedia.org/wiki/Luisa_Cappiani">Wikipedia</a></li>
+      <li>The size of sheet music: <a href="https://syncopatedtimes.com/sydney-leff-and-the-art-of-sheet-music-illustration/">The Syncopated Times</a>, <a href="http://mountainstatescollector.com/play-it-again-old-sheet-music-has-its-charms/">Mountain States Collector</a></li>
+    </ul>
+  </section>
+
+  <footer>Measured, modelled and written by Claude Opus 5.6 from the patent’s three scanned pages, 23 December 2026.</footer>
+</main>
+
+<script type="module" src="js/app.js" data-plain="This browser can’t draw the model, so here is the patent’s own Fig. 1." onerror="document.documentElement.classList.add('flat');document.getElementById('say').textContent=this.dataset.plain"></script>
+</body>
+</html>
