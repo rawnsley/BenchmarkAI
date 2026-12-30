@@ -1,0 +1,1218 @@
+{
+ "patent": {
+  "number": "US 346,530",
+  "title": "Sheet-Music Case",
+  "inventor": "Luisa Cappiani",
+  "residence": "New York, N. Y.",
+  "filed": "1886-04-05",
+  "serial": "197,914",
+  "patented": "1886-08-03",
+  "model": false,
+  "attorneys": "C. A. Snow & Co",
+  "witnesses": {
+   "drawing": [
+    "M. E. Fowler",
+    "J. W. Garner"
+   ],
+   "specification": [
+    "E. G. Siggert",
+    "Wm. N. Moore"
+   ]
+  },
+  "lithographer": "N. Peters, Photo-Lithographer, Washington, D. C."
+ },
+ "source": {
+  "file": "CappianiPatent.pdf",
+  "bytes": 235185,
+  "pages": [
+   "drawing sheet",
+   "text, page 1",
+   "text, page 2"
+  ],
+  "scan": {
+   "width": 2320,
+   "height": 3408,
+   "per_inch": 300
+  }
+ },
+ "figures": [
+  {
+   "figure": "Fig. 1",
+   "file": "figures/fig-1.png",
+   "shows": "A view from the front right, above, with both lids open. The ribbon is drawn, the pile slopes forward over the lid, and sheet 25 is half out and curling.",
+   "letters": [
+    "A",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "N"
+   ],
+   "box_on_scan": {
+    "x": 300,
+    "y": 560,
+    "width": 1420,
+    "height": 960
+   },
+   "patent": "a perspective view of a sheet-music case embodying my improvements, with the lids open to disclose the sheet-music",
+   "ref": "1:13–16"
+  },
+  {
+   "figure": "Fig. 2",
+   "file": "figures/fig-2.png",
+   "shows": "A section down the middle, shut. The front is on the left. Slanted hatching marks the cut boards. The broken line is the edge of the cover’s flange K, which lies behind the cut.",
+   "letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H",
+    "I",
+    "L",
+    "M",
+    "O"
+   ],
+   "box_on_scan": {
+    "x": 500,
+    "y": 1530,
+    "width": 1140,
+    "height": 480
+   },
+   "patent": "a vertical longitudinal sectional view of the same, showing the lids closed",
+   "ref": "1:16–18"
+  },
+  {
+   "figure": "Fig. 3",
+   "file": "figures/fig-3.png",
+   "shows": "The same section, open, with the ribbon pulled and the pile drawn forward. The printed words “Witnesses” and “Inventor” and a signature run into it.",
+   "letters": [
+    "A",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "O"
+   ],
+   "box_on_scan": {
+    "x": 300,
+    "y": 1970,
+    "width": 1560,
+    "height": 800
+   },
+   "patent": "a similar view with the lids open",
+   "ref": "1:18–19"
+  }
+ ],
+ "parts": [
+  {
+   "letter": "A",
+   "name": "Case",
+   "what": "The rectangular box. One end is open.",
+   "patent": [
+    {
+     "text": "A represents a rectangular case",
+     "ref": "1:20"
+    },
+    {
+     "text": "made of pasteboard or any other preferred material, and is covered with alligator-skin, plush, or any other preferred material",
+     "ref": "1:21–23"
+    },
+    {
+     "text": "One end of the case is open",
+     "ref": "1:25–26"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "Boards 8 to 11 units thick in section."
+  },
+  {
+   "letter": "B",
+   "name": "Bottom",
+   "what": "Sticks out in front of the open end.",
+   "patent": [
+    {
+     "text": "the bottom B of the case extends for a suitable distance beyond the open end thereof",
+     "ref": "1:26–28"
+    }
+   ],
+   "figures": [
+    2
+   ],
+   "measured": "Lettered in Fig. 2 only."
+  },
+  {
+   "letter": "C",
+   "name": "Sides",
+   "what": "Carry the flanges D at the front.",
+   "patent": [
+    {
+     "text": "The sides C of the case have projecting flanges D",
+     "ref": "1:28–29"
+    }
+   ],
+   "figures": [
+    1,
+    2
+   ],
+   "measured": "The side ends on a slant, 98° from the bottom, and the cover’s flange K shuts against it."
+  },
+  {
+   "letter": "D",
+   "name": "Flanges of the sides",
+   "what": "Run forward as far as the bottom does, and stand a little inside the sides.",
+   "patent": [
+    {
+     "text": "which extend beyond the open end of the case to the outer edge of the projecting portion of the bottom B",
+     "ref": "1:29–32"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "They reach the front edge of B exactly."
+  },
+  {
+   "letter": "E",
+   "name": "Cut corners",
+   "what": "The upper corners of D, cut off at a slant.",
+   "patent": [
+    {
+     "text": "The upper corners of the flanges D are beveled or inclined, as at E",
+     "ref": "1:32–33"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "Cut at 44°, starting 276 units above the underside."
+  },
+  {
+   "letter": "F",
+   "name": "Inner lid",
+   "what": "Hinged to the front edge of B. Shut, it stands between the flanges D. Open, it lies level. Its inner face is the first index.",
+   "patent": [
+    {
+     "text": "has one edge hinged to the projecting outer edge of the bottom B of the case",
+     "ref": "1:34–36"
+    },
+    {
+     "text": "The inner side of the said inner lid forms a tablet, (index,)",
+     "ref": "1:48–50"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "269 units long and 12 to 14 thick. Open, it slopes down 2.3°."
+  },
+  {
+   "letter": "G",
+   "name": "Tape",
+   "what": "Holds F level. On one flange only.",
+   "patent": [
+    {
+     "text": "connected to one of the flanges D by means of a ribbon or tape, G, which supports the said lid in a horizontal position when the same is opened",
+     "ref": "1:39–42"
+    }
+   ],
+   "figures": [
+    1,
+    3
+   ],
+   "measured": "On the viewer’s left. Set at 45°, from the front edge of D to the middle of the lid."
+  },
+  {
+   "letter": "H",
+   "name": "Outer cover",
+   "what": "Hinged to the top I. Shuts over F and the front. Thrown back, it stands upright on the case. Its inner face is the second index.",
+   "patent": [
+    {
+     "text": "H represents an outer cover, which is hinged to the top I of the case",
+     "ref": "1:43–44"
+    },
+    {
+     "text": "being adapted to fold over the inner lid, F",
+     "ref": "1:47–48"
+    },
+    {
+     "text": "The inner side of the outer lid or cover, H, also forms a tablet",
+     "ref": "1:56–57"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "As tall as the case."
+  },
+  {
+   "letter": "I",
+   "name": "Top",
+   "what": "The top of the case. The cover hinges on it and the ribbon L is fixed under it.",
+   "patent": [
+    {
+     "text": "hinged to the top I of the case",
+     "ref": "1:43–44"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "Named once in the text."
+  },
+  {
+   "letter": "K",
+   "name": "Flanges of the cover",
+   "what": "Side pieces of H that fit over D.",
+   "patent": [
+    {
+     "text": "provided with side flanges, K, which fit over the projecting side flanges, D, of the case when the cover is closed",
+     "ref": "1:44–47"
+    }
+   ],
+   "figures": [
+    1,
+    3
+   ],
+   "measured": "98 units wide at the free end and 151 at the hinge. In Fig. 2 its slanted edge is the broken line."
+  },
+  {
+   "letter": "L",
+   "name": "Draw ribbon",
+   "what": "Fixed under the top. Runs back, down behind the pile, forward under it, and out over the lid.",
+   "patent": [
+    {
+     "text": "To the top of the case, on the inner side thereof, at a suitable distance from the rear end of the case, is attached one end of a draw ribbon or tape, L",
+     "ref": "1:60–63"
+    },
+    {
+     "text": "provided with a suitable weight, pendant, or tassel, or other preferred device, to prevent the ribbon from slipping through the fingers",
+     "ref": "1:68–71"
+    }
+   ],
+   "figures": [
+    1,
+    2,
+    3
+   ],
+   "measured": "About 77 units wide in Fig. 1. The weight is a rod 10 units across, 114 beyond the lid."
+  },
+  {
+   "letter": "M",
+   "name": "Handle",
+   "what": "On the outside of H.",
+   "patent": [
+    {
+     "text": "provided on its outer side with a suitable handle, M, which may be of any preferred ornamental construction",
+     "ref": "1:72–75"
+    }
+   ],
+   "figures": [
+    2,
+    3
+   ],
+   "measured": "Drawn only from the side: a plate, a ring and a drop. It hangs down in both figures."
+  },
+  {
+   "letter": "N",
+   "name": "Wear-plates",
+   "what": "On the corners of H.",
+   "patent": [
+    {
+     "text": "wear-plates or corner-bindings N",
+     "ref": "1:76–77"
+    },
+    {
+     "text": "to prevent injury to the corners of the covers H by abrasion",
+     "ref": "1:79–80"
+    }
+   ],
+   "figures": [
+    1
+   ],
+   "measured": "Wavy edges. Two rivets show in each."
+  },
+  {
+   "letter": "O",
+   "name": "Cushions",
+   "what": "Under the four corners of the bottom.",
+   "patent": [
+    {
+     "text": "provided at its corners with cushions O, made of any suitable elastic material, to prevent the case from wearing or scratching the upper side of the music-stand",
+     "ref": "1:81–85"
+    }
+   ],
+   "figures": [
+    2,
+    3
+   ],
+   "measured": "About 45 units across and 10 high."
+  }
+ ],
+ "use": [
+  {
+   "step": "Sort the music by kind, one case to a kind.",
+   "patent": "sheets belonging to each separate class are placed in separate cases",
+   "ref": "1:88–90"
+  },
+  {
+   "step": "Number each piece at the bottom, in the right or left corner.",
+   "patent": "Each piece of music is numbered at the bottom of the sheet, at either the right or left hand corner",
+   "ref": "1:90–92"
+  },
+  {
+   "step": "Stack the pieces in the case, on top of the ribbon.",
+   "patent": "the said sheets are placed in the case one above the other, the pile lying upon the tape or ribbon L",
+   "ref": "1:92–94"
+  },
+  {
+   "step": "Write each title against its number, on F first and then on H.",
+   "patent": "the index may be continued from the tablet F to the tablet H",
+   "ref": "2:9–10"
+  },
+  {
+   "step": "Open both lids and pull the ribbon. The pile slides out on to the lid.",
+   "patent": "thereby sliding the pile of music forwardly from the case onto the lid or cover F",
+   "ref": "2:15–17"
+  },
+  {
+   "step": "The lowest sheets move first, so the front of the pile becomes a slope.",
+   "patent": "The sheets at the bottom of the pile are moved first, and the superincumbent sheets are moved successively by the action of the ribbon or tape, which arranges the bottom edges of the sheets upon an incline on the lid or cover F",
+   "ref": "2:17–22"
+  },
+  {
+   "step": "Take the piece, and put it back in its place by number.",
+   "patent": "the musician returns it to its proper place in the pile of its number",
+   "ref": "2:25–26"
+  }
+ ],
+ "claims": [
+  {
+   "element": "Box",
+   "claim_1": {
+    "text": "a rectangular box or case, A",
+    "ref": "2:39–40"
+   },
+   "claim_2": {
+    "text": "a rectangular box or case, A",
+    "ref": "2:61–62"
+   }
+  },
+  {
+   "element": "Inner lid",
+   "claim_1": {
+    "text": "having one lid, F, hinged to its open end",
+    "ref": "2:40–41"
+   },
+   "claim_2": {
+    "text": "having the inner lid, F, hinged to the open end thereof",
+    "ref": "2:62–63"
+   }
+  },
+  {
+   "element": "Tape",
+   "claim_1": {
+    "text": "the tape or strap G, to support and hold the lid in a horizontal position when it is thrown down for use",
+    "ref": "2:41–43"
+   },
+   "claim_2": {
+    "text": "the tape or strap G, to support or hold said lid in a horizontal position when it is thrown down for use",
+    "ref": "2:63–66"
+   }
+  },
+  {
+   "element": "Outer cover",
+   "claim_1": {
+    "text": "the upper or outer cover, H, hinged to the case and arranged to be thrown back and supported in a vertical position upon the top of the case",
+    "ref": "2:43–46"
+   },
+   "claim_2": {
+    "text": "the upper or outer cover or lid, H, hinged to the case and arranged to be thrown back and supported in a vertical position upon the top of the case",
+    "ref": "2:66–69"
+   }
+  },
+  {
+   "element": "Index",
+   "claim_1": {
+    "text": "so as to expose the index on the inner face of the outer cover",
+    "ref": "2:46–48"
+   },
+   "claim_2": {
+    "text": "so as to expose the index on the inner face of the outer cover",
+    "ref": "2:69–70"
+   }
+  },
+  {
+   "element": "Fit of the lid",
+   "claim_1": {
+    "text": "the inner cover or lid, F, fitting between the inner sides of the case",
+    "ref": "2:48–49"
+   },
+   "claim_2": {
+    "text": "the inner cover or lid, F, fitting between the inner sides of the case",
+    "ref": "2:70–72"
+   }
+  },
+  {
+   "element": "Fit of the cover",
+   "claim_1": {
+    "text": "the outer covering, H, inclosing the inner cover and the front end of the case when the case is closed",
+    "ref": "2:49–52"
+   },
+   "claim_2": {
+    "text": "the outer cover, H, inclosing the inner cover and the front end of the case when the case is closed",
+    "ref": "2:72–74"
+   }
+  },
+  {
+   "element": "Ribbon",
+   "claim_1": {
+    "text": "the ribbon or tape L, secured to the top of the case forward of the rear end, passed behind and under the pile of music in the case, and extending out over and resting upon the inner cover or lid, F, whereby when the ribbon or tape is pulled upon the sheets of music will be moved forwardly from the case and be supported by the lid F",
+    "ref": "2:52–59"
+   },
+   "claim_2": null
+  }
+ ],
+ "measurements": {
+  "unit": "one pixel of the scan, 300 to the inch",
+  "mm_per_unit_if_sheets_are_14_inches": 0.51,
+  "case_length": 818.0,
+  "groups": {
+   "The case": [
+    {
+     "what": "Length, front edge of B to the outside of the rear",
+     "fig_2": 819.4,
+     "fig_3": 816.6,
+     "unit": "px"
+    },
+    {
+     "what": "Height, underside to top",
+     "fig_2": 358.6,
+     "fig_3": 357.6,
+     "unit": "px"
+    },
+    {
+     "what": "Thickness of the bottom",
+     "fig_2": 10.6,
+     "fig_3": 9.5,
+     "unit": "px"
+    },
+    {
+     "what": "Thickness of the top",
+     "fig_2": 8.9,
+     "fig_3": 8.7,
+     "unit": "px"
+    },
+    {
+     "what": "Thickness of the rear",
+     "fig_2": 10.7,
+     "fig_3": 8.2,
+     "unit": "px"
+    },
+    {
+     "what": "Cut corner E starts, above the underside",
+     "fig_2": 275.8,
+     "fig_3": 275.7,
+     "unit": "px"
+    },
+    {
+     "what": "Slope of the cut corner",
+     "fig_2": 43.6,
+     "fig_3": 44.1,
+     "unit": "degrees"
+    }
+   ],
+   "The cover H": [
+    {
+     "what": "Height",
+     "fig_2": 358.3,
+     "fig_3": 360.7,
+     "unit": "px"
+    },
+    {
+     "what": "Depth at the hinge, outside of H to the hinge line",
+     "fig_2": 151.6,
+     "fig_3": 150.3,
+     "unit": "px"
+    },
+    {
+     "what": "Depth at the free end",
+     "fig_2": 97.6,
+     "fig_3": 98.5,
+     "unit": "px"
+    },
+    {
+     "what": "Slant of the joint between C and K",
+     "fig_2": 98.5,
+     "fig_3": 98.2,
+     "unit": "degrees"
+    },
+    {
+     "what": "Hinge line, behind the front edge of B",
+     "fig_2": 140.8,
+     "fig_3": 136.0,
+     "unit": "px"
+    },
+    {
+     "what": "Thickness",
+     "fig_2": 10.8,
+     "fig_3": 9.5,
+     "unit": "px"
+    }
+   ],
+   "The lid F": [
+    {
+     "what": "Length",
+     "fig_2": 267.9,
+     "fig_3": 270.4,
+     "unit": "px"
+    },
+    {
+     "what": "Thickness",
+     "fig_2": 12.0,
+     "fig_3": 13.9,
+     "unit": "px"
+    },
+    {
+     "what": "Slope when open",
+     "fig_2": null,
+     "fig_3": 2.3,
+     "unit": "degrees"
+    }
+   ],
+   "The music": [
+    {
+     "what": "Length of the pile",
+     "fig_2": 715.1,
+     "fig_3": 679.5,
+     "unit": "px"
+    },
+    {
+     "what": "Height of the pile’s top above the underside",
+     "fig_2": 264,
+     "fig_3": 251,
+     "unit": "px"
+    },
+    {
+     "what": "Lines drawn in the pile",
+     "fig_2": 48,
+     "fig_3": 43,
+     "unit": "count"
+    },
+    {
+     "what": "Lowest sheet ahead of the highest",
+     "fig_2": 0,
+     "fig_3": 242,
+     "unit": "px"
+    },
+    {
+     "what": "Slope of the front",
+     "fig_2": null,
+     "fig_3": 44.5,
+     "unit": "degrees"
+    }
+   ],
+   "The ribbon L": [
+    {
+     "what": "Fixed under the top, behind the front edge of B",
+     "fig_2": 524.6,
+     "fig_3": 564,
+     "unit": "px"
+    },
+    {
+     "what": "Slope from there to the back of the pile",
+     "fig_2": 18.0,
+     "fig_3": 23.4,
+     "unit": "degrees"
+    },
+    {
+     "what": "Weight, beyond the end of the lid",
+     "fig_2": null,
+     "fig_3": 114,
+     "unit": "px"
+    },
+    {
+     "what": "Loose end beyond the weight",
+     "fig_2": null,
+     "fig_3": 72,
+     "unit": "px"
+    }
+   ],
+   "Small parts": [
+    {
+     "what": "Tape G on the flange, above the underside",
+     "fig_2": null,
+     "fig_3": "124 to 188",
+     "unit": "px"
+    },
+    {
+     "what": "Tape G on the lid, from its hinge",
+     "fig_2": null,
+     "fig_3": "115 to 173",
+     "unit": "px"
+    },
+    {
+     "what": "Slope of the tape",
+     "fig_2": null,
+     "fig_3": 44.8,
+     "unit": "degrees"
+    },
+    {
+     "what": "Front cushion, behind the front edge of B",
+     "fig_2": "25 to 69",
+     "fig_3": "25 to 69",
+     "unit": "px"
+    },
+    {
+     "what": "Rear cushion, behind the front edge of B",
+     "fig_2": "748 to 794",
+     "fig_3": "748 to 794",
+     "unit": "px"
+    },
+    {
+     "what": "Middle of the handle, above the underside",
+     "fig_2": 165,
+     "fig_3": 165,
+     "unit": "px"
+    }
+   ]
+  }
+ },
+ "fig_1_corners": {
+  "note": "pixels from the top left of figures/fig-1.png, where straight lines fitted to the ink cross",
+  "points": {
+   "rear_top_right": [
+    1334.5,
+    399.3
+   ],
+   "rear_bot_right": [
+    1337.9,
+    740.8
+   ],
+   "rear_top_right2": [
+    1339.1,
+    398.5
+   ],
+   "reb_top": [
+    875.2,
+    480.0
+   ],
+   "reb_bot": [
+    849.6,
+    832.8
+   ],
+   "DR_bev_front": [
+    748.5,
+    565.3
+   ],
+   "DR_bev_top": [
+    802.9,
+    500.3
+   ],
+   "DR_bot_front": [
+    748.6,
+    844.4
+   ],
+   "DL_bev_front": [
+    356.2,
+    424.2
+   ],
+   "DL_bev_top": [
+    417.8,
+    370.9
+   ],
+   "KR_top_front": [
+    891.6,
+    127.3
+   ],
+   "KR_top_rear": [
+    970.5,
+    119.9
+   ],
+   "KR_bot_rear": [
+    969.3,
+    463.5
+   ],
+   "KL_top_front": [
+    494.7,
+    34.1
+   ],
+   "H_in_topleft": [
+    589.0,
+    34.2
+   ],
+   "H_in_botleft": [
+    588.0,
+    339.1
+   ],
+   "strip_fl_up": [
+    473.2,
+    345.6
+   ],
+   "strip_fl_lo": [
+    461.9,
+    362.1
+   ],
+   "strip_fr_lo": [
+    865.0,
+    490.7
+   ],
+   "lid_free_left": [
+    142.4,
+    716.7
+   ],
+   "lid_free_right": [
+    481.5,
+    889.3
+   ],
+   "lid_free_right_b": [
+    481.3,
+    899.0
+   ],
+   "pile_tl": [
+    493.9,
+    459.3
+   ],
+   "pile_bl": [
+    301.4,
+    679.8
+   ],
+   "pile_br": [
+    677.1,
+    841.3
+   ],
+   "tab_v1_top": [
+    606.7,
+    38.3
+   ],
+   "tab_v2_top": [
+    710.8,
+    62.6
+   ],
+   "tab_v4_top": [
+    834.1,
+    91.4
+   ],
+   "tab_v1_bot": [
+    606.5,
+    344.7
+   ],
+   "tab_v2_bot": [
+    710.4,
+    376.5
+   ],
+   "tab_v4_bot": [
+    832.6,
+    413.9
+   ]
+  }
+ },
+ "index_on_H": {
+  "tablet": "H",
+  "columns": [
+   [
+    32,
+    45
+   ],
+   [
+    46,
+    59
+   ],
+   [
+    60,
+    73
+   ]
+  ],
+  "rows": 14,
+  "marked": [
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   40,
+   41,
+   43,
+   45,
+   47,
+   50,
+   51,
+   54,
+   55,
+   56,
+   57,
+   61,
+   64
+  ],
+  "numbers_seen_elsewhere": {
+   "top sheet of the pile": 73,
+   "sheet half drawn out": 25
+  }
+ },
+ "conflicts": [
+  {
+   "what": "A wrong letter",
+   "detail": "The lid is said to fold up “between the outer edges of the projecting flanges E” (1:37–38). E is the cut corner. The flanges are D."
+  },
+  {
+   "what": "Two lengths for the pile",
+   "detail": "It is 715 units long in Fig. 2 and 680 in Fig. 3, a difference of 5%."
+  },
+  {
+   "what": "73 pieces, fewer lines",
+   "detail": "The index and the top sheet both reach 73, but Fig. 2 draws 48 lines in the pile and Fig. 3 draws 43."
+  },
+  {
+   "what": "The route of the ribbon",
+   "detail": "It is said to come out “between the inner and outer lids” (1:66–67). Fig. 2 folds it behind the inner lid instead."
+  },
+  {
+   "what": "The length of the ribbon",
+   "detail": "Fig. 2 shows no weight on its folded end, and there is too little of it to reach as far as it does in Fig. 3."
+  },
+  {
+   "what": "Where the ribbon is fixed",
+   "detail": "It leaves the top 525 units behind the front edge in Fig. 2 and 564 in Fig. 3."
+  },
+  {
+   "what": "The table",
+   "detail": "Both sections rule the table level with the underside of B, so the cushions O would have to sink into it."
+  },
+  {
+   "what": "The cover’s hinge",
+   "detail": "It is a strip on the outside of the joint in Fig. 2 and on the inside in Fig. 3."
+  },
+  {
+   "what": "The lid in Fig. 1",
+   "detail": "Drawn in perspective, the lid is about a quarter longer than the sections allow (21% on its left edge and 29% on its right, if the case is 640 units wide)."
+  },
+  {
+   "what": "The ribbon in Fig. 1",
+   "detail": "Its weight lies about 210 units, or some 10 cm, further out than in Fig. 3."
+  },
+  {
+   "what": "The view in Fig. 1",
+   "detail": "No single viewpoint fits the whole drawing. The best one still misses some corners of the case by 25 pixels."
+  },
+  {
+   "what": "The covered index",
+   "detail": "The lid’s index is there to be read while choosing a piece, but the pile drawn forward in Fig. 3 lies over about half of it."
+  }
+ ],
+ "left_open": [
+  {
+   "what": "Size",
+   "detail": "No measurement is given anywhere. American sheet music was about 11 by 14 inches before the First World War. If the pile is 14 inches long, one unit is 0.51 mm and the case is about 42 cm long and 18 cm high."
+  },
+  {
+   "what": "Width",
+   "detail": "No figure shows the case square on. Fig. 1 fits any width from 560 to 800 units (29 to 41 cm) about equally well."
+  },
+  {
+   "what": "Front of the handle",
+   "detail": "Figs. 2 and 3 show it from the side. In Fig. 1 it is hidden behind the cover."
+  },
+  {
+   "what": "Four cushions",
+   "detail": "The text says “at its corners”. The sections show one at the front and one at the rear."
+  },
+  {
+   "what": "Lines 1 to 31",
+   "detail": "The numbers drawn on the lid F are blots. H starts at 32, so F must hold 1 to 31."
+  },
+  {
+   "what": "Colours and linings",
+   "detail": "Only the case’s material is named: pasteboard, covered with alligator-skin or plush."
+  },
+  {
+   "what": "How the lids stay shut",
+   "detail": "No catch or lock is drawn or mentioned."
+  }
+ ],
+ "text": {
+  "paragraphs": [
+   {
+    "text": "To all whom it may concern:",
+    "ref": "1:1"
+   },
+   {
+    "text": "Be it known that I, LUISA CAPPIANI, a citizen of the United States, residing at New York, in the county of New York and State of New York, have invented a new and useful Improvement in Sheet-Music Cases, of which the following is a specification.",
+    "ref": "1:2–7"
+   },
+   {
+    "text": "My invention relates to an improvement in sheet-music cases; and it consists in the peculiar construction and arrangement of devices, that will be more fully set forth hereinafter, and particularly pointed out in the claims.",
+    "ref": "1:8–12"
+   },
+   {
+    "text": "In the drawings, Figure 1 is a perspective view of a sheet-music case embodying my improvements, with the lids open to disclose the sheet-music. Fig. 2 is a vertical longitudinal sectional view of the same, showing the lids closed. Fig. 3 is a similar view with the lids open.",
+    "ref": "1:13–19"
+   },
+   {
+    "text": "A represents a rectangular case, which is made of pasteboard or any other preferred material, and is covered with alligator-skin, plush, or any other preferred material, and ornamented in any desired style, so as to make the case beautiful and attractive. One end of the case is open, and the bottom B of the case extends for a suitable distance beyond the open end thereof. The sides C of the case have projecting flanges D, which extend beyond the open end of the case to the outer edge of the projecting portion of the bottom B. The upper corners of the flanges D are beveled or inclined, as at E.",
+    "ref": "1:20–33"
+   },
+   {
+    "text": "F represents the inner lid, which has one edge hinged to the projecting outer edge of the bottom B of the case, whereby the said lid may be folded upwardly between the outer edges of the projecting flanges E. This lid is connected to one of the flanges D by means of a ribbon or tape, G, which supports the said lid in a horizontal position when the same is opened.",
+    "ref": "1:34–42"
+   },
+   {
+    "text": "H represents an outer cover, which is hinged to the top I of the case. This cover is provided with side flanges, K, which fit over the projecting side flanges, D, of the case when the cover is closed, the said outer cover being adapted to fold over the inner lid, F. The inner side of the said inner lid forms a tablet, (index,) which is suitably ruled and divided into any desired number of vertical columns, and to the left of each line of each column of the tablet is inscribed a figure or number, which figures run successively from 1 up to any desired number, according to the capacity of the case. The inner side of the outer lid or cover, H, also forms a tablet, and is likewise ruled and divided into vertically-numbered columns.",
+    "ref": "1:43–59"
+   },
+   {
+    "text": "To the top of the case, on the inner side thereof, at a suitable distance from the rear end of the case, is attached one end of a draw ribbon or tape, L. This ribbon is of a suitable length to bear against the upper side of the case, the rear end thereof and the bottom, and extend outwardly from the case between the inner and outer lids. The outer end of the said ribbon or tape is provided with a suitable weight, pendant, or tassel, or other preferred device, to prevent the ribbon from slipping through the fingers.",
+    "ref": "1:60–71"
+   },
+   {
+    "text": "The outer cover or lid, H, of the case is provided on its outer side with a suitable handle, M, which may be of any preferred ornamental construction, and the corners of the said cover are provided with wear-plates or corner-bindings N, which may be of any suitable preferred ornamental form, and the function of which is to prevent injury to the corners of the covers H by abrasion.",
+    "ref": "1:72–80"
+   },
+   {
+    "text": "The bottom of the case is provided at its corners with cushions O, made of any suitable elastic material, to prevent the case from wearing or scratching the upper side of the music-stand, upon which the case is placed.",
+    "ref": "1:81–85"
+   },
+   {
+    "text": "The sheets of music are divided into separate classes or varieties—such as operatic arias, church music, &c.—and sheets belonging to each separate class are placed in separate cases. Each piece of music is numbered at the bottom of the sheet, at either the right or left hand corner, and the said sheets are placed in the case one above the other, the pile lying upon the tape or ribbon L. The name of each numbered sheet is inscribed in its appropriate place opposite the corresponding number on the tablets F and H. For instance, the title of sheet No. 1—“Clafero Orpheo,” par Gluck—is inscribed on line No. 1 of the tablet F, the title of sheet No. 2—“D’Amor Sul’ah, Trovatore,” Verdi—being inscribed on the second line of the said tablet, and the title of the third sheet—“Casta Diva,” Norma, Bellini—being inscribed on the third line of the said tablet, and so on for each succeeding sheet of music.",
+    "ref": "1:86–2:6"
+   },
+   {
+    "text": "If the capacity of the case is such that there is not room upon the tablet F for the names of all the pieces of music, the index may be continued from the tablet F to the tablet H, as will be readily understood.",
+    "ref": "2:7–11"
+   },
+   {
+    "text": "When it is desired to abstract a certain sheet of music from the case, the covers F and H are first opened, and the musician draws upon the tape or ribbon L, thereby sliding the pile of music forwardly from the case onto the lid or cover F. The sheets at the bottom of the pile are moved first, and the superincumbent sheets are moved successively by the action of the ribbon or tape, which arranges the bottom edges of the sheets upon an incline on the lid or cover F, thereby enabling the desired sheet to be readily selected from the pile and withdrawn. When the piece has been sung or played, the musician returns it to its proper place in the pile of its number.",
+    "ref": "2:12–26"
+   },
+   {
+    "text": "A music-case thus constructed will be found of great utility and convenience, as it provides a means for keeping the music in regular order, and renders each sheet accessible at any moment, thus saving the time usually lost in searching for a particular sheet in a large pile. This music-case also forms an attractive ornament for the music-stand in the parlor, and is economical inasmuch as it preserves the paper, preventing it from getting torn or soiled.",
+    "ref": "2:27–36"
+   },
+   {
+    "text": "Having thus described my invention, I claim—",
+    "ref": "2:37–38"
+   },
+   {
+    "text": "1. The sheet-music case comprising a rectangular box or case, A, having one lid, F, hinged to its open end, the tape or strap G, to support and hold the lid in a horizontal position when it is thrown down for use, the upper or outer cover, H, hinged to the case and arranged to be thrown back and supported in a vertical position upon the top of the case, so as to expose the index on the inner face of the outer cover, the inner cover or lid, F, fitting between the inner sides of the case, and the outer covering, H, inclosing the inner cover and the front end of the case when the case is closed, and the ribbon or tape L, secured to the top of the case forward of the rear end, passed behind and under the pile of music in the case, and extending out over and resting upon the inner cover or lid, F, whereby when the ribbon or tape is pulled upon the sheets of music will be moved forwardly from the case and be supported by the lid F, substantially as described.",
+    "ref": "2:39–60"
+   },
+   {
+    "text": "2. The sheet-music case comprising a rectangular box or case, A, having the inner lid, F, hinged to the open end thereof, the tape or strap G, to support or hold said lid in a horizontal position when it is thrown down for use, the upper or outer cover or lid, H, hinged to the case and arranged to be thrown back and supported in a vertical position upon the top of the case, so as to expose the index on the inner face of the outer cover, the inner cover or lid, F, fitting between the inner sides of the case, and the outer cover, H, inclosing the inner cover and the front end of the case when the case is closed, as set forth.",
+    "ref": "2:61–74"
+   },
+   {
+    "text": "In testimony that I claim the foregoing as my own I have hereto affixed my signature in presence of two witnesses.",
+    "ref": "2:75–77"
+   }
+  ],
+  "lines": {
+   "page_1": [
+    "To all whom it may concern:",
+    "Be it known that I, LUISA CAPPIANI, a citi-",
+    "zen of the United States, residing at New York,",
+    "in the county of New York and State of New",
+    "York, have invented a new and useful Im-",
+    "provement in Sheet-Music Cases, of which the",
+    "following is a specification.",
+    "My invention relates to an improvement in",
+    "sheet-music cases; and it consists in the pecu-",
+    "liar construction and arrangement of devices,",
+    "that will be more fully set forth hereinafter,",
+    "and particularly pointed out in the claims.",
+    "In the drawings, Figure 1 is a perspective",
+    "view of a sheet-music case embodying my im-",
+    "provements, with the lids open to disclose the",
+    "sheet-music. Fig. 2 is a vertical longitudinal",
+    "sectional view of the same, showing the lids",
+    "closed. Fig. 3 is a similar view with the lids",
+    "open.",
+    "A represents a rectangular case, which is",
+    "made of pasteboard or any other preferred",
+    "material, and is covered with alligator-skin,",
+    "plush, or any other preferred material, and",
+    "ornamented in any desired style, so as to make",
+    "the case beautiful and attractive. One end of",
+    "the case is open, and the bottom B of the case",
+    "extends for a suitable distance beyond the",
+    "open end thereof. The sides C of the case",
+    "have projecting flanges D, which extend be-",
+    "yond the open end of the case to the outer",
+    "edge of the projecting portion of the bottom",
+    "B. The upper corners of the flanges D are",
+    "beveled or inclined, as at E.",
+    "F represents the inner lid, which has one",
+    "edge hinged to the projecting outer edge of",
+    "the bottom B of the case, whereby the said lid",
+    "may be folded upwardly between the outer",
+    "edges of the projecting flanges E. This lid is",
+    "connected to one of the flanges D by means of",
+    "a ribbon or tape, G, which supports the said",
+    "lid in a horizontal position when the same is",
+    "opened.",
+    "H represents an outer cover, which is hinged",
+    "to the top I of the case. This cover is pro-",
+    "vided with side flanges, K, which fit over the",
+    "projecting side flanges, D, of the case when",
+    "the cover is closed, the said outer cover be-",
+    "ing adapted to fold over the inner lid, F. The",
+    "inner side of the said inner lid forms a tablet,",
+    "(index,) which is suitably ruled and divided",
+    "into any desired number of vertical columns,",
+    "and to the left of each line of each column of",
+    "the tablet is inscribed a figure or number,",
+    "which figures run successively from 1 up to",
+    "any desired number, according to the capacity",
+    "of the case. The inner side of the outer lid",
+    "or cover, H, also forms a tablet, and is like-",
+    "wise ruled and divided into vertically-num-",
+    "bered columns.",
+    "To the top of the case, on the inner side",
+    "thereof, at a suitable distance from the rear",
+    "end of the case, is attached one end of a draw",
+    "ribbon or tape, L. This ribbon is of a suit-",
+    "able length to bear against the upper side of",
+    "the case, the rear end thereof and the bottom,",
+    "and extend outwardly from the case between",
+    "the inner and outer lids. The outer end of",
+    "the said ribbon or tape is provided with a suit-",
+    "able weight, pendant, or tassel, or other pre-",
+    "ferred device, to prevent the ribbon from slip-",
+    "ping through the fingers.",
+    "The outer cover or lid, H, of the case is pro-",
+    "vided on its outer side with a suitable handle,",
+    "M, which may be of any preferred ornamental",
+    "construction, and the corners of the said cover",
+    "are provided with wear-plates or corner-bind-",
+    "ings N, which may be of any suitable pre-",
+    "ferred ornamental form, and the function of",
+    "which is to prevent injury to the corners of",
+    "the covers H by abrasion.",
+    "The bottom of the case is provided at its",
+    "corners with cushions O, made of any suita-",
+    "ble elastic material, to prevent the case from",
+    "wearing or scratching the upper side of the",
+    "music-stand, upon which the case is placed.",
+    "The sheets of music are divided into sepa-",
+    "rate classes or varieties—such as operatic",
+    "arias, church music, &c.—and sheets belong-",
+    "ing to each separate class are placed in sepa-",
+    "rate cases. Each piece of music is numbered",
+    "at the bottom of the sheet, at either the right",
+    "or left hand corner, and the said sheets are",
+    "placed in the case one above the other, the",
+    "pile lying upon the tape or ribbon L. The",
+    "name of each numbered sheet is inscribed in",
+    "its appropriate place opposite the correspond-",
+    "ing number on the tablets F and H. For in-",
+    "stance, the title of sheet No. 1—“Clafero Or-",
+    "pheo,” par Gluck—is inscribed on line No. 1 of",
+    "the tablet F, the title of sheet No. 2—“D’Amor"
+   ],
+   "page_2": [
+    "Sul’ah, Trovatore,” Verdi—being inscribed on",
+    "the second line of the said tablet, and the title",
+    "of the third sheet—“Casta Diva,” Norma, Bel-",
+    "lini—being inscribed on the third line of the",
+    "said tablet, and so on for each succeeding",
+    "sheet of music.",
+    "If the capacity of the case is such that there",
+    "is not room upon the tablet F for the names",
+    "of all the pieces of music, the index may be",
+    "continued from the tablet F to the tablet H,",
+    "as will be readily understood.",
+    "When it is desired to abstract a certain",
+    "sheet of music from the case, the covers F and",
+    "H are first opened, and the musician draws",
+    "upon the tape or ribbon L, thereby sliding",
+    "the pile of music forwardly from the case onto",
+    "the lid or cover F. The sheets at the bottom",
+    "of the pile are moved first, and the superin-",
+    "cumbent sheets are moved successively by the",
+    "action of the ribbon or tape, which arranges",
+    "the bottom edges of the sheets upon an incline",
+    "on the lid or cover F, thereby enabling the",
+    "desired sheet to be readily selected from the",
+    "pile and withdrawn. When the piece has been",
+    "sung or played, the musician returns it to its",
+    "proper place in the pile of its number.",
+    "A music-case thus constructed will be found",
+    "of great utility and convenience, as it provides",
+    "a means for keeping the music in regular or-",
+    "der, and renders each sheet accessible at any",
+    "moment, thus saving the time usually lost in",
+    "searching for a particular sheet in a large pile.",
+    "This music-case also forms an attractive orna-",
+    "ment for the music-stand in the parlor, and is",
+    "economical inasmuch as it preserves the pa-",
+    "per, preventing it from getting torn or soiled.",
+    "Having thus described my invention, I",
+    "claim—",
+    "1. The sheet-music case comprising a rect-",
+    "angular box or case, A, having one lid, F,",
+    "hinged to its open end, the tape or strap G, to",
+    "support and hold the lid in a horizontal posi-",
+    "tion when it is thrown down for use, the up-",
+    "per or outer cover, H, hinged to the case and",
+    "arranged to be thrown back and supported in",
+    "a vertical position upon the top of the case, so",
+    "as to expose the index on the inner face of the",
+    "outer cover, the inner cover or lid, F, fitting",
+    "between the inner sides of the case, and the",
+    "outer covering, H, inclosing the inner cover",
+    "and the front end of the case when the case is",
+    "closed, and the ribbon or tape L, secured to the",
+    "top of the case forward of the rear end, passed",
+    "behind and under the pile of music in the case,",
+    "and extending out over and resting upon the",
+    "inner cover or lid, F, whereby when the rib-",
+    "bon or tape is pulled upon the sheets of music",
+    "will be moved forwardly from the case and be",
+    "supported by the lid F, substantially as de-",
+    "scribed.",
+    "2. The sheet-music case comprising a rect-",
+    "angular box or case, A, having the inner lid,",
+    "F, hinged to the open end thereof, the tape",
+    "or strap G, to support or hold said lid in a",
+    "horizontal position when it is thrown down",
+    "for use, the upper or outer cover or lid, H,",
+    "hinged to the case and arranged to be thrown",
+    "back and supported in a vertical position upon",
+    "the top of the case, so as to expose the index",
+    "on the inner face of the outer cover, the inner",
+    "cover or lid, F, fitting between the inner sides",
+    "of the case, and the outer cover, H, inclosing",
+    "the inner cover and the front end of the case",
+    "when the case is closed, as set forth.",
+    "In testimony that I claim the foregoing as",
+    "my own I have hereto affixed my signature in",
+    "presence of two witnesses."
+   ]
+  }
+ }
+}
